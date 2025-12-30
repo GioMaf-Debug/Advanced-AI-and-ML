@@ -1,0 +1,8 @@
+{
+  "best_params": {
+    "clf__n_estimators": 150,
+    "clf__min_samples_split": 5,
+    "clf__max_depth": null
+  },
+  "best_cv_score_f1_macro": 0.98053471475728
+}

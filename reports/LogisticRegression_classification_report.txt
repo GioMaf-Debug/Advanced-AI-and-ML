@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+    Envelope     0.9786    0.9514    0.9648      1297
+    LargeBox     0.9229    0.9191    0.9210      6041
+   MediumBox     0.9033    0.9109    0.9071      8596
+    SmallBox     0.9137    0.9112    0.9124      4066
+
+    accuracy                         0.9161     20000
+   macro avg     0.9296    0.9231    0.9263     20000
+weighted avg     0.9162    0.9161    0.9161     20000
